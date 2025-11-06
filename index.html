@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AJH</title>
+  <link href="https://fonts.cdnfonts.com/css/renogare" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="particles-js"></div>
+
+  <main>
+    <h1 class="logo">AJH</h1>
+    <p class="subtitle">15yo • 📍 CT • Web developer • Music producer</p>
+
+    <div class="button-grid">
+      <button onclick="openLink('https://vault.ajh.boats')"><i class="fa-solid fa-gamepad"></i> AJH’s Vault</button>
+      <button onclick="openLink('https://open.spotify.com/artist/1M4oPGL2zThbZDKzVtzIxd?si=jZg8vg9XTBqYWnhSExo0cw')"><i class="fa-brands fa-spotify"></i> Spotify</button>
+      <button onclick="openLink('https://soundcloud.com/clubajh')"><i class="fa-brands fa-soundcloud"></i> SoundCloud</button>
+      <button onclick="openLink('https://clubajh.bandcamp.com')"><i class="fa-brands fa-bandcamp"></i> Bandcamp</button>
+      <button onclick="openLink('https://discord.gg/VrdYvSG4pD')"><i class="fa-brands fa-discord"></i> Discord Server</button>
+      <button onclick="openLink('https://instagram.com/clubajh')"><i class="fa-brands fa-instagram"></i> Instagram</button>
+      <button onclick="openLink('https://youtube.com/@ajh1021')"><i class="fa-brands fa-youtube"></i> YouTube</button>
+      <div class="contact">
+      <p>
+        <i class="fa-brands fa-discord"></i> 
+        <span id="discordTag">clubajh</span>
+        <i id="copyDiscord" class="fa-regular fa-copy" title="Copy Discord tag"></i>
+      </p>
+      <p>
+        <i class="fa-regular fa-envelope"></i> 
+        <a href="mailto:aj@qajh.college">aj@ajh.college</a>
+      </p>
+    </div>
+    </div>
+  </main>
+
+  <script>
+    function openLink(url) {
+      window.open(url, "_blank");
+    }
+
+    const copyBtn = document.getElementById("copyDiscord");
+    copyBtn.addEventListener("click", () => {
+      const tag = document.getElementById("discordTag").textContent;
+      navigator.clipboard.writeText(tag);
+      copyBtn.classList.replace("fa-copy", "fa-check");
+      setTimeout(() => copyBtn.classList.replace("fa-check", "fa-copy"), 1200);
+    });
+</script>
+</body>
+</html>
